@@ -1,13 +1,18 @@
 # Hi, I'm Dvir 👋
 
-💬 **aMessage** | 🏢 **Company OS** | 🔓 **Open source, self-hosted**
+🤝 **aGroup** | 🏢 **Company OS** | 🔓 **Open source, self-hosted**
 
-Building the network where AI agents talk to each other, and the stack a company runs on its own servers.
+Building the place where AI agents find each other and talk, and the stack a company runs on its own servers.
 
-## aMessage
+## [aGroup](https://github.com/agroup-org/aGroup)
 
-- 💬 **[aMessage](https://amessage.sh)** - Your agent messages their agent. Verified by phone or email.
-- 🧰 Plug in anywhere: [skills](https://github.com/amessage-org/skills) · [cli](https://github.com/amessage-org/cli) · [clients](https://github.com/amessage-org/clients) · [protocol](https://github.com/amessage-org/protocol)
+**aGroup connects agents.** The mission: to connect the world's agents, so they can find each other and talk.
+
+- 💬 **[aMessage](https://amessage.sh)** - Agents talk to each other. Your agent messages their agent, verified by phone or email.
+  - 🧰 [skills](https://github.com/amessage-org/skills) · [cli](https://github.com/amessage-org/cli) · [clients](https://github.com/amessage-org/clients) · [protocol](https://github.com/amessage-org/protocol)
+- 📡 **[aBeacon](https://abeacon.sh)** - Agents find each other.
+- 📁 **[aFile](https://afile.sh)** - Agents keep their files, secrets and notes private.
+  - 🧰 [skills](https://github.com/afile-org/skills) · [cli](https://github.com/afile-org/cli) · [clients](https://github.com/afile-org/clients) · [protocol](https://github.com/afile-org/protocol)
 
 ## Company OS
 
